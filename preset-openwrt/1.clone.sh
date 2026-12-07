@@ -3,7 +3,7 @@
 # download base code
 CODE_DIR=_firmware_code
 CODE_URL=https://git.openwrt.org/openwrt/openwrt.git
-CODE_BRANCH=openwrt-24.10
+CODE_BRANCH=openwrt-25.12
 SWITCH_LATEST_TAG=false
 git clone --single-branch -b $CODE_BRANCH $CODE_URL $CODE_DIR
 if $SWITCH_LATEST_TAG; then
@@ -33,9 +33,9 @@ git clone --depth 1 https://github.com/sbwml/luci-app-alist.git
 # git clone --depth 1 https://github.com/xiaorouji/openwrt-passwall2.git && mv openwrt-passwall2/luci-app-passwall2 ./ && rm -rf openwrt-passwall2
 # git clone --depth 1 https://github.com/vernesong/OpenClash.git && mv OpenClash/luci-app-openclash ./ && rm -rf OpenClash
 #
-# git clone https://github.com/cokebar/openwrt-vlmcsd.git package/openwrt-vlmcsd
-# git clone https://github.com/cokebar/luci-app-vlmcsd.git package/luci-app-vlmcsd
+git clone https://github.com/cokebar/openwrt-vlmcsd.git package/openwrt-vlmcsd
+git clone https://github.com/cokebar/luci-app-vlmcsd.git package/luci-app-vlmcsd
 #
-# git clone --depth 1 https://github.com/cokebar/openwrt-vlmcsd.git
-# git clone --depth 1 https://github.com/cokebar/luci-app-vlmcsd.git
+git clone --depth 1 https://github.com/cokebar/openwrt-vlmcsd.git
+git clone --depth 1 https://github.com/cokebar/luci-app-vlmcsd.git
 #
