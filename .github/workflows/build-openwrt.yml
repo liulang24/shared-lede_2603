@@ -18,6 +18,7 @@ on:
         type: choice
         options:
           - 'qihoo-c301'
+          - 'konka-komi-a31'
           - 'phicomm-k3'
           - 'tenda-ac9'
           - 'xiaomi-ax3600'
